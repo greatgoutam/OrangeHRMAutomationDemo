@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="OrangeHRM Hybrid Suite" parallel="false">
+  <test name="OrangeHRM UI Tests">
+    <parameter name="baseUrl" value="https://orangehrm.com/"/>
+    <parameter name="browser" value="chrome"/>
+    <parameter name="headless" value="false"/>
+    <classes>
+      <class name="tests.LogoPresenceTest"/>
+      <class name="tests.DataSecurityPromiseTest"/>
+    </classes>
+  </test>
+</suite>
